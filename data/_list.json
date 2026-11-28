@@ -648,6 +648,15 @@
         "records": []
     },
     {
+        "name": "Killbot",
+        "author": "Blodstep",
+        "verifier": "Blodstep",
+        "ytid": "",
+        "thumbnail": "https://i.ytimg.com/vi/5RKIaEInWGE/sddefault.jpg",
+        "percentToQualify": 100,
+        "records": []
+    },
+    {
         "name": "0 Techno",
         "author": "cherryteam",
         "verifier": "Dolphy",
