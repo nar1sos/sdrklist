@@ -585,6 +585,15 @@
         "records": []
     },
     {
+        "name": "Autumn",
+        "author": "Fusion425",
+        "verifier": "Tinushi",
+        "ytid": "https://demonlist-thumbnails-prod.s3.partur.dev/classic/2481.webp",
+        "thumbnail": "",
+        "percentToQualify": 100,
+        "records": []
+    },
+    {
         "name": "Cadrega City",
         "author": "Pennutoh",
         "verifier": "Sunix",
@@ -2124,6 +2133,15 @@
         "records": []
     },
     {
+        "name": "Aoreta",
+        "author": "HaelNineUser",
+        "verifier": "Hael9",
+        "ytid": "",
+        "thumbnail": "https://i.ytimg.com/vi/x1v1tgRK-wo/maxresdefault.jpg",
+        "percentToQualify": 100,
+        "records": []
+    },
+    {
         "name": "Me Lin A",
         "author": "n1ckxd",
         "verifier": "Eiriley",
@@ -2138,15 +2156,6 @@
         "verifier": "royen",
         "ytid": "",
         "thumbnail": "https://i.ytimg.com/vi/dJuwyw1Pvpg/hqdefault.jpg",
-        "percentToQualify": 100,
-        "records": []
-    },
-    {
-        "name": "Aoreta",
-        "author": "HaelNineUser",
-        "verifier": "Hael9",
-        "ytid": "",
-        "thumbnail": "https://i.ytimg.com/vi/x1v1tgRK-wo/maxresdefault.jpg",
         "percentToQualify": 100,
         "records": []
     },
